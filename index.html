@@ -158,13 +158,13 @@ footer a { color: #887755; border-bottom-color: #3a3020; }
 </head>
 <body>
 
-<nav class="breadcrumb"><a href="/ifhub/">IF Hub</a> &rsaquo; Dracula's Castle</nav>
+<nav class="breadcrumb"><a href="../ifhub/">IF Hub</a> &rsaquo; Dracula's Castle</nav>
 
 <h1>Dracula's Castle</h1>
 <p class="subtitle">A Text Adventure — BASIC & Inform 7</p>
 
-<a class="play-latest" href="/dracula/play.html">→ Play the Inform 7 version</a>
-<a class="play-latest" href="/ifhub/app.html?game=dracula">Play in IF Hub</a>
+<a class="play-latest" href="play.html">→ Play the Inform 7 version</a>
+<a class="play-latest" href="../ifhub/app.html?game=dracula">Play in IF Hub</a>
 
 <div class="credits-box">
   <h3>Original Game</h3>
@@ -194,7 +194,7 @@ footer a { color: #887755; border-bottom-color: #3a3020; }
     <li>Compiled to Glulx (.ulx) and played in-browser via Parchment</li>
     <li>Walkthrough, source browser, and IF Hub framed view</li>
   </ul>
-  <div class="version-action" data-gid="dracula" data-play="/dracula/play.html" data-source="/dracula/story.ni" data-walkthrough="/dracula/walkthrough.txt">
+  <div class="version-action" data-gid="dracula" data-play="../dracula/play.html" data-source="../dracula/story.ni" data-walkthrough="../dracula/walkthrough.txt">
     <select class="va-action"><option value="play">Play Game</option><option value="source">View Source</option><option value="walkthrough">View Walkthrough</option></select>
     <label class="va-fs"><input type="checkbox"> Fullscreen</label>
     <button class="va-go" type="button">GO</button>
@@ -211,7 +211,7 @@ footer a { color: #887755; border-bottom-color: #3a3020; }
     <li>Custom wwwbasic.js patch to emit spaces for TAB(n) so the castle art renders cleanly</li>
     <li>Annotated source viewer covering the engine, lookup tables, and puzzle structure</li>
   </ul>
-  <div class="version-action" data-gid="dracula-v0" data-play="/dracula-v0/play.html" data-source="/dracula-v0/source.html" data-walkthrough="">
+  <div class="version-action" data-gid="dracula-v0" data-play="../dracula-v0/play.html" data-source="../dracula-v0/source.html" data-walkthrough="">
     <select class="va-action"><option value="play">Play Game</option><option value="source">View Source</option></select>
     <label class="va-fs"><input type="checkbox"> Fullscreen</label>
     <button class="va-go" type="button">GO</button>
@@ -237,12 +237,12 @@ footer a { color: #887755; border-bottom-color: #3a3020; }
 <p>Inform 7 — <a href="https://ganelson.github.io/inform-website/">project site</a> · <a href="https://en.wikipedia.org/wiki/Graham_Nelson">Graham Nelson</a> · <a href="https://en.wikipedia.org/wiki/Emily_Short">Emily Short</a> · <a href="https://github.com/ganelson/inform">compiler</a> · <a href="https://i7-dungeon.sourceforge.net/index.html">Dean Menezes' Inform 7 Dungeon Port</a>. IF community: <a href="https://intfiction.org/">IntFiction Forum</a> · <a href="https://ifdb.org/">IFDB</a>. BASIC runtime: <a href="https://github.com/google/wwwbasic">wwwBASIC</a> by Google.</p>
 
 <footer>
-<p><a href="/ifhub/">&larr; Back to IF Hub</a></p>
+<p><a href="../ifhub/">&larr; Back to IF Hub</a></p>
 </footer>
 
 <script>
 // Delegated handler for version-action GO buttons. Mirrors the IF Hub card:
-// fullscreen -> direct URL; otherwise -> /ifhub/app.html?game=<id>&view=<view>.
+// fullscreen -> direct URL; otherwise -> the hub's app.html?game=<id>&view=<view>.
 document.addEventListener('click', function(ev) {
   var btn = ev.target.closest('.version-action .va-go');
   if (!btn) return;
@@ -255,7 +255,7 @@ document.addEventListener('click', function(ev) {
            : action === 'walkthrough' ? 'walkthrough'
            : 'game';
   // Fullscreen opens the game's own play page; source and walkthrough are hub views.
-  window.location.href = (fullscreen && action === 'play') ? url : ('/ifhub/app.html?game=' + gid + '&view=' + view);
+  window.location.href = (fullscreen && action === 'play') ? url : ('../ifhub/app.html?game=' + gid + '&view=' + view);
 });
 </script>
 
